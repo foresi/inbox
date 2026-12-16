@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Inbox\Infrastructure\Controller;
+namespace Foresi\Inbox\Integration\Ui\Controller;
 
 use Foresi\Inbox\Application\DeclaredAction;
 use Foresi\Inbox\Application\InboxActions;
@@ -15,6 +15,7 @@ use Foresi\Inbox\Application\ItemDetail;
 use Foresi\Inbox\Application\ItemReads;
 use Foresi\Inbox\Application\RecordOutputs;
 use Foresi\Inbox\Contract\InboxActionInput;
+use Foresi\Inbox\Infrastructure\Controller\ActionForm;
 use Foresi\Shared\Contract\RefusalKind;
 use Foresi\Shared\Contract\Refused;
 use Foresi\Shared\Infrastructure\Operation\InputMapper;

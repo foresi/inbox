@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Inbox\Infrastructure\Controller;
+namespace Foresi\Inbox\Integration\Ui\Controller;
 
 use Foresi\Activities\Contract\LinkableRecords;
 use Foresi\Inbox\Application\Api\CreateContactFromItemInput;
@@ -30,7 +30,7 @@ use Foresi\Inbox\Application\View\InboxLists;
 use Foresi\Inbox\Domain\InboxItem;
 use Foresi\Inbox\Domain\ItemState;
 use Foresi\Inbox\Infrastructure\Column\InboxCells;
-use Foresi\Inbox\Infrastructure\Column\InboxColumns;
+use Foresi\Inbox\Integration\Ui\Column\InboxColumns;
 use Foresi\Instance\Application\InstanceClock;
 use Foresi\Mail\Contract\MailAttachmentContent;
 use Foresi\Mail\Contract\MailMessageView;
@@ -53,11 +53,11 @@ use Foresi\Shared\Application\View\WorkingFilter;
 use Foresi\Shared\Contract\RefusalKind;
 use Foresi\Shared\Contract\Refused;
 use Foresi\Shared\Infrastructure\View\FilterSheet;
-use Foresi\Ui\Column\RememberedDisplay;
 use Foresi\Ui\Contract\Opens;
+use Foresi\Ui\Contract\RememberedDisplays;
+use Foresi\Ui\Contract\ViewBars;
 use Foresi\Ui\Contract\WorkingDisplay;
 use Foresi\Ui\Contract\WorkingState;
-use Foresi\Ui\View\ViewBar;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\InputBag;
 use Symfony\Component\HttpFoundation\JsonResponse;
@@ -114,8 +114,8 @@ final class InboxController extends AbstractController
         private readonly TranslatorInterface $translator,
         private readonly ListViews $listViews,
         private readonly ActorRole $actor,
-        private readonly RememberedDisplay $rememberedDisplay,
-        private readonly ViewBar $viewBar,
+        private readonly RememberedDisplays $rememberedDisplay,
+        private readonly ViewBars $viewBar,
         private readonly FilterSheet $filterSheet,
         private readonly InboxActions $actions,
         private readonly SuggestionCards $suggestionCards,

@@ -16,7 +16,7 @@
 {% block dialog_body %}
     {# A new address answers with the page of its address, which Turbo would refuse as a form answer without a redirect. #}
     <form method="post" id="inbox-address-form" action="{{ action }}" class="grid gap-4"{% if mode == 'new' %} data-turbo="false"{% endif %} novalidate>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Inbox\\Infrastructure\\Controller\\AccountInboxController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Inbox\\Integration\\Ui\\Controller\\AccountInboxController::TOKEN')) }}">
         <twig:Ui:TextInput name="label" id="label" :label="'inbox.account.field.label'|trans" :help="'inbox.account.field.label_help'|trans" :value="label" :error="error" maxlength="80" required autocomplete="off" />
     </form>
 {% endblock %}

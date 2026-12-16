@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Inbox\Infrastructure\Slot;
+namespace Foresi\Inbox\Integration\Ui\Slot;
 
 use Foresi\Ui\Contract\Slot\SlotItem;
 use Foresi\Ui\Contract\Slot\SlotProvider;

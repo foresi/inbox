@@ -6,11 +6,11 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Inbox\Infrastructure\Navigation;
+namespace Foresi\Inbox\Integration\Ui\Navigation;
 
 use Foresi\Identity\Contract\StaffCheck;
-use Foresi\Inbox\Infrastructure\Controller\AccountInboxController;
-use Foresi\Inbox\Infrastructure\Controller\InboxController;
+use Foresi\Inbox\Integration\Ui\Controller\AccountInboxController;
+use Foresi\Inbox\Integration\Ui\Controller\InboxController;
 use Foresi\Ui\Contract\Navigation\CoreNavigationAreas;
 use Foresi\Ui\Contract\Navigation\NavigationArea;
 use Foresi\Ui\Contract\Navigation\NavigationItem;

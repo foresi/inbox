@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Inbox\Infrastructure\Controller;
+namespace Foresi\Inbox\Integration\Ui\Controller;
 
 use Foresi\Inbox\Application\DecideSuggestions;
 use Foresi\Inbox\Application\Decision;
@@ -20,6 +20,7 @@ use Foresi\Inbox\Domain\StepState;
 use Foresi\Inbox\Domain\Suggestion;
 use Foresi\Inbox\Domain\SuggestionState;
 use Foresi\Inbox\Domain\SuggestionStep;
+use Foresi\Inbox\Infrastructure\Controller\ActionForm;
 use Foresi\Shared\Contract\RefusalKind;
 use Foresi\Shared\Contract\Refused;
 use Foresi\Shared\Infrastructure\Operation\OperationField;

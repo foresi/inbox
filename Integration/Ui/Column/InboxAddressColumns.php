@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Inbox\Infrastructure\Column;
+namespace Foresi\Inbox\Integration\Ui\Column;
 
 use Foresi\Inbox\Application\View\InboxAddressLists;
 use Foresi\Instance\Application\InstanceClock;

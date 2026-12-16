@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Inbox\Infrastructure\Navigation;
+namespace Foresi\Inbox\Integration\Ui\Navigation;
 
 use Foresi\Inbox\Application\InboxRefused;
 use Foresi\Inbox\Application\ItemReads;

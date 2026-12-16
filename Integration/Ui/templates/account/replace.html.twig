@@ -15,7 +15,7 @@
 
 {% block dialog_body %}
     <form method="post" id="inbox-address-form" action="{{ path('app_account_inbox_replace', {id: id}) }}" class="grid gap-4" data-turbo="false" novalidate>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Inbox\\Infrastructure\\Controller\\AccountInboxController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Inbox\\Integration\\Ui\\Controller\\AccountInboxController::TOKEN')) }}">
         {% if error is not null %}<twig:Ui:Alert tone="error">{{ error }}</twig:Ui:Alert>{% endif %}
         <p class="m-0 text-text">{{ 'inbox.account.replace_text'|trans({label: label}) }}</p>
     </form>

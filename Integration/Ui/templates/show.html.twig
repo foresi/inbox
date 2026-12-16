@@ -20,7 +20,7 @@
 {% set crumbs = [{label: 'nav.item.inbox'|trans, href: path('app_inbox')}, {label: title}] %}
 {% set csrf = csrf_token(token) %}
 {% set focus = constant('Foresi\\Ui\\Component\\Style::FOCUS') %}
-{% set suggestion_form = constant('Foresi\\Inbox\\Infrastructure\\Controller\\SuggestionController::FORM') %}
+{% set suggestion_form = constant('Foresi\\Inbox\\Integration\\Ui\\Controller\\SuggestionController::FORM') %}
 {% set open_suggestions = suggestions.open|filter(card => card.decidable) %}
 
 {% block title %}{{ title }}{% endblock %}

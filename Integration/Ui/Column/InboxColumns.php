@@ -6,9 +6,10 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Inbox\Infrastructure\Column;
+namespace Foresi\Inbox\Integration\Ui\Column;
 
 use Foresi\Inbox\Application\View\InboxLists;
+use Foresi\Inbox\Infrastructure\Column\InboxCells;
 use Foresi\Shared\Domain\View\AttributeType;
 use Foresi\Ui\Contract\Attribute;
 use Foresi\Ui\Contract\DataSource;

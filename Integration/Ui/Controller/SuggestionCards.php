@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Inbox\Infrastructure\Controller;
+namespace Foresi\Inbox\Integration\Ui\Controller;
 
 use Foresi\Inbox\Application\DeclaredAction;
 use Foresi\Inbox\Application\InboxActions;
@@ -18,6 +18,7 @@ use Foresi\Inbox\Domain\StepState;
 use Foresi\Inbox\Domain\Suggestion;
 use Foresi\Inbox\Domain\SuggestionState;
 use Foresi\Inbox\Domain\SuggestionStep;
+use Foresi\Inbox\Infrastructure\Controller\ActionForm;
 use Foresi\Instance\Application\InstanceClock;
 use Foresi\Shared\Infrastructure\Operation\OperationField;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;

@@ -6,11 +6,11 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Inbox\Infrastructure\Controller;
+namespace Foresi\Inbox\Integration\Ui\Controller;
 
 use Foresi\Inbox\Application\InboxPurpose;
 use Foresi\Inbox\Application\View\InboxAddressLists;
-use Foresi\Inbox\Infrastructure\Column\InboxAddressColumns;
+use Foresi\Inbox\Integration\Ui\Column\InboxAddressColumns;
 use Foresi\Instance\Application\InstanceClock;
 use Foresi\Mail\Contract\IssuedAddress;
 use Foresi\Mail\Contract\OwnAddress;
@@ -19,8 +19,8 @@ use Foresi\Shared\Application\View\ListSlot;
 use Foresi\Shared\Contract\RefusalKind;
 use Foresi\Shared\Contract\Refused;
 use Foresi\Shared\Infrastructure\View\FilterSheet;
+use Foresi\Ui\Contract\ListTables;
 use Foresi\Ui\Contract\WorkingState;
-use Foresi\Ui\View\ListTable;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Request;
@@ -61,7 +61,7 @@ final class AccountInboxController extends AbstractController
         private readonly InstanceClock $clock,
         private readonly TranslatorInterface $translator,
         private readonly InboxAddressLists $lists,
-        private readonly ListTable $listTable,
+        private readonly ListTables $listTable,
         private readonly FilterSheet $filterSheet,
     ) {
     }
